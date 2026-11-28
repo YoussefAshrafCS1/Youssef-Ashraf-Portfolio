@@ -6,13 +6,12 @@ My personal portfolio website: a single, dependency-free HTML page.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-## Features
+## What's on the page
 
-- **Command palette** (`Ctrl+K` / `⌘K`) with keyboard navigation, search and copy-to-clipboard actions
-- **Animated particle network** drawn with the Canvas API
-- **Project filters** by category, with animated transitions and an empty state
-- **Interactive "terminal"** card that simulates a `dotnet run`
-- Auto-hiding navbar, scroll-progress bar, and a responsive layout from 360 px to desktop
+- **Selected work**: the loan eligibility ML project, NLP and customer segmentation training work, DEPI .NET assignments and a university Java project
+- **Interactive results chart**: train vs validation accuracy for each of the nine loan-model settings, switchable by algorithm, built with plain HTML, CSS and a few lines of JavaScript
+- **Education and training** timeline, grouped **skills**, and contact details
+- Responsive down to 360 px, keyboard focus styles, and reduced-motion support
 
 ## Structure
 
@@ -20,7 +19,7 @@ My personal portfolio website: a single, dependency-free HTML page.
 |---|---|
 | `index.html` | All markup, styles and scripts |
 | `youssef-profile.jpg` | Profile photo |
-| `YoussefDev.png`, `Neural Y.png` | Logo and favicon |
+| `Neural Y.png` | Favicon |
 
 ## Run locally
 
