@@ -191,7 +191,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="wrap hero-grid">
       <div>
         <h1><span>Youssef</span><span>Ashraf</span><span>Farouk</span></h1>
-        <p class="lede">I build C# applications on SQL Server and machine learning models in Python. Third-year Computer Science student at Ain Shams University and DEPI Full-Stack .NET scholar, based in Cairo.</p>
+        <p class="lede">I build C# and .NET applications, and AI tools and machine learning models in Python. Third-year Computer Science student at Ain Shams University and DEPI Full-Stack .NET scholar, based in Cairo.</p>
         <p class="status">Looking for a .NET or machine learning internship</p>
         <div class="actions">
           <a class="btn solid" href="mailto:youssefashrafcs01@gmail.com">Email me</a>
@@ -215,7 +215,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="wrap">
       <div class="section-head">
         <h2>Selected work</h2>
-        <p>Projects and assignments from my degree and training programs. Each one links to its code where the code is public.</p>
+        <p>Projects from my degree, training programs and team work. Each one links to its code where the code is public.</p>
       </div>
 
       <article class="feature" aria-labelledby="loan-title">
@@ -267,48 +267,70 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
 
       <ul class="work" style="margin-top:56px">
         <li>
-          <div class="meta"><strong>NLP fundamentals</strong>ConnectX Summer Training<br>August 2026</div>
+          <div class="meta"><strong>AI web application</strong>ConnectX Summer Training, team project<br>August 2026</div>
           <div>
-            <h3>From word counts to self-attention</h3>
-            <p>Six graded Python exercises tracing how text representation evolved. I built a bag-of-words matrix and showed why it ignores word order, solved word analogies with GloVe vectors, simulated memory decay in RNNs versus LSTMs, computed self-attention weights with softmax, tokenized text with DistilBERT's subword tokenizer, and wrote classic NLTK preprocessing with stop-word removal and stemming.</p>
-            <ul class="tags" aria-label="Technologies"><li>Python</li><li>NumPy</li><li>Gensim</li><li>Hugging Face Transformers</li><li>NLTK</li></ul>
+            <h3>Wikipedia research assistant</h3>
+            <p>A FastAPI service that pulls a live Wikipedia article and uses LangChain prompt chains on Groq-hosted models to write a summary for the reader's level, a vocabulary list and a four-question quiz. It also scores readability with the Flesch formula, suggests related articles and exports everything as a Markdown study deck. A persona router sets the tone and temperature for beginner or academic readers.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Groq</li><li>Pydantic</li><li>JavaScript</li></ul>
+            <a class="textlink" href="https://github.com/YoussefAshrafCS1/Wikipedia-Research-Assistant" target="_blank" rel="noopener">Read the code on GitHub</a>
           </div>
         </li>
         <li>
-          <div class="meta"><strong>.NET and databases</strong>Digital Egypt Pioneers Initiative<br>July 2026 to now</div>
+          <div class="meta"><strong>In progress</strong>Six-person team project<br>November 2026 to now</div>
           <div>
-            <h3>Full-Stack .NET track assignments</h3>
-            <ul class="points">
-              <li>Designed ER models for four case studies (a music catalog, a sales office, a hospital and an airline) and implemented them in SQL Server.</li>
-              <li>Built C# applications with Entity Framework Core, including entity relationships, and LINQ: a music catalog, a warehouse, a sales office and a student-department system.</li>
-              <li>Delivered a Smart Car Rental System, plus C# console programs for ATM withdrawals, a shopping cart and number statistics.</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies"><li>C#</li><li>SQL Server</li><li>Entity Framework Core</li><li>LINQ</li></ul>
+            <h3>BaccaCode learning platform</h3>
+            <p>A bilingual Arabic and English platform that teaches Python to Egyptian secondary students, where quiz results feed mistake analysis and personalised study plans. I own the quiz engine: I modelled quizzes, questions and attempts, with their status and type enums, in the domain layer of a four-layer ASP.NET Core solution on .NET 10 (API, Application, Domain, Infrastructure).</p>
+            <ul class="tags" aria-label="Technologies"><li>C#</li><li>ASP.NET Core</li><li>.NET 10</li><li>Layered architecture</li><li>Git</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="meta"><strong>.NET console application</strong>Digital Egypt Pioneers Initiative<br>September 2026</div>
+          <div>
+            <h3>Car rental system</h3>
+            <p>Runs a rental branch from the console: registering customers with validation, renting and returning cars, charging 150 EGP for each overdue day after a 14-day due date, and keeping each customer's rental history. Customers and managers inherit from an abstract user class, cars own their status rules, LINQ handles lookups, and invalid actions raise exceptions the menu reports without crashing.</p>
+            <ul class="tags" aria-label="Technologies"><li>C#</li><li>.NET 9</li><li>OOP</li><li>LINQ</li></ul>
+            <a class="textlink" href="https://github.com/YoussefAshrafCS1/Car-Rental-System" target="_blank" rel="noopener">Read the code on GitHub</a>
+          </div>
+        </li>
+        <li>
+          <div class="meta"><strong>C++ console application</strong>University project<br>May 2025</div>
+          <div>
+            <h3>Movie store management system</h3>
+            <p>Manages a movie-rental store's catalogue and customers: rentals with due dates, returns with overdue fees, ratings with running averages, and reports on overdue accounts, most-rented movies and top customers. Data is saved to and loaded from text files with file streams, so nothing is lost between runs.</p>
+            <ul class="tags" aria-label="Technologies"><li>C++</li><li>File I/O</li><li>Structs</li></ul>
+            <a class="textlink" href="https://github.com/YoussefAshrafCS1/Movie-Store-Cpp" target="_blank" rel="noopener">Read the code on GitHub</a>
+          </div>
+        </li>
+        <li>
+          <div class="meta"><strong>Data mining</strong>Data Mining course project<br>November 2026</div>
+          <div>
+            <h3>Association rules with Eclat</h3>
+            <p>Implemented the Eclat algorithm from scratch in Python: converting transactions into vertical item-to-transaction lists, finding frequent itemsets by intersecting those lists, generating rules with support and confidence, and using lift to label each rule as a positive or negative correlation. Ran the whole pipeline across a grid of nine support and confidence thresholds.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Eclat</li><li>Association rules</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="meta"><strong>NLP fundamentals</strong>ConnectX Summer Training<br>August 2026</div>
+          <div>
+            <h3>From word counts to self-attention</h3>
+            <p>Six graded Python exercises tracing how text representation evolved: a bag-of-words matrix, GloVe word analogies, a simulation of RNN and LSTM memory decay, self-attention weights with softmax, DistilBERT subword tokenization, and classic NLTK preprocessing.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>NumPy</li><li>Gensim</li><li>Hugging Face Transformers</li><li>NLTK</li></ul>
           </div>
         </li>
         <li>
           <div class="meta"><strong>Customer segmentation</strong>ApplAi Summer Training<br>August 2025</div>
           <div>
             <h3>Grouping mall customers by spending</h3>
-            <p>Explored a mall customer dataset, checked numeric columns for outliers with z-scores, chose the number of clusters with the elbow method, segmented customers with K-Means, and compared Logistic Regression and Random Forest classifiers on a high-spender label.</p>
+            <p>Explored a mall customer dataset, checked for outliers with z-scores, chose the number of clusters with the elbow method, segmented customers with K-Means, and compared Logistic Regression and Random Forest classifiers on a high-spender label.</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Scikit-Learn</li><li>Seaborn</li></ul>
           </div>
         </li>
         <li>
-          <div class="meta"><strong>Desktop application</strong>University team project<br>2025</div>
+          <div class="meta"><strong>.NET and databases</strong>Digital Egypt Pioneers Initiative<br>July 2026 to now</div>
           <div>
-            <h3>Movie management system</h3>
-            <p>A Java desktop application built in a team with object-oriented design and a modular structure. I implemented the search functionality.</p>
-            <ul class="tags" aria-label="Technologies"><li>Java</li><li>OOP</li></ul>
-          </div>
-        </li>
-        <li>
-          <div class="meta"><strong>This website</strong>Personal project<br>2026</div>
-          <div>
-            <h3>Portfolio</h3>
-            <p>A single dependency-free HTML page. The chart above is plain HTML and CSS driven by a few lines of JavaScript, with the numbers taken straight from the loan model's output.</p>
-            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <a class="textlink" href="https://github.com/YoussefAshrafCS1/Youssef-Ashraf-Portfolio" target="_blank" rel="noopener">View the source</a>
+            <h3>Database and Entity Framework assignments</h3>
+            <p>Designed ER models for four case studies (a music catalog, a sales office, a hospital and an airline) and implemented them in SQL Server, then built C# applications with Entity Framework Core relationships and LINQ for a music catalog, a warehouse, a sales office and a student-department system.</p>
+            <ul class="tags" aria-label="Technologies"><li>C#</li><li>SQL Server</li><li>Entity Framework Core</li><li>LINQ</li></ul>
           </div>
         </li>
       </ul>
@@ -335,7 +357,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
           <div>
             <h3>ConnectX Summer Training</h3>
             <div class="org">Ain Shams University</div>
-            <p>Natural language processing, from bag-of-words to Transformers.</p>
+            <p>Natural language processing from bag-of-words to Transformers, and a team-built AI web application with FastAPI, LangChain and Groq.</p>
           </div>
         </li>
         <li>
@@ -351,7 +373,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
           <div>
             <h3>B.Sc. Computer Science</h3>
             <div class="org">Faculty of Computer and Information Sciences, Ain Shams University</div>
-            <p>Coursework includes data structures in C++, object-oriented programming in Java, databases, operating systems, artificial intelligence and data mining.</p>
+            <p>Coursework includes data structures in C++, object-oriented programming, databases, operating systems, artificial intelligence and data mining.</p>
           </div>
         </li>
       </ol>
@@ -371,11 +393,11 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
         </div>
         <div>
           <h3>.NET and data</h3>
-          <ul><li>Entity Framework Core</li><li>LINQ</li><li>SQL Server</li><li>ER modeling</li><li>Relational database design</li></ul>
+          <ul><li>ASP.NET Core <small>(in progress)</small></li><li>Entity Framework Core</li><li>LINQ</li><li>SQL Server</li><li>ER modeling and database design</li></ul>
         </div>
         <div>
-          <h3>Machine learning</h3>
-          <ul><li>Scikit-Learn</li><li>Pandas and NumPy</li><li>Matplotlib and Seaborn</li><li>Classification and clustering</li><li>NLP basics <small>(GloVe, tokenizers, NLTK)</small></li></ul>
+          <h3>AI and machine learning</h3>
+          <ul><li>Scikit-Learn, Pandas, NumPy</li><li>FastAPI and Pydantic</li><li>LangChain and Groq LLMs</li><li>Classification, clustering, association rules</li><li>NLP basics <small>(GloVe, tokenizers, NLTK)</small></li></ul>
         </div>
         <div>
           <h3>Tools</h3>
@@ -400,7 +422,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Youssef Ashraf Farouk</div>
+  <div class="wrap">© 2026 Youssef Ashraf Farouk. This site is a single HTML page; <a href="https://github.com/YoussefAshrafCS1/Youssef-Ashraf-Portfolio" target="_blank" rel="noopener">view its source</a>.</div>
 </footer>
 
 <script>
